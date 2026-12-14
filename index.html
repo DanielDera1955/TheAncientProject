@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>The Ancient Project | Websites, SEO and AI visibility for businesses in Nigeria</title>
+<meta name="description" content="Websites that bring in customers, and get you found on Google and AI tools. For businesses in Enugu and across Nigeria.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239A6B2F'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' font-family='Georgia,serif' font-weight='700' fill='%23F5F1EA'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F1EA;--card:#FBF8F2;--ink:#1F1B16;--muted:#6B6358;--line:#E2DACB;--bronze:#9A6B2F;--bronze-d:#7F5522;--ok:#1A8F62;--serif:'Fraunces',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px)}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:30;background:rgba(245,241,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--serif);font-weight:700;font-size:25px;letter-spacing:-.3px;text-decoration:none}
+.logo b{color:var(--bronze);font-weight:700}
+.links{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:500}
+.links a{text-decoration:none;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--bronze);color:#fff;font-weight:600;font-size:15px;padding:13px 22px;border-radius:8px;text-decoration:none;border:0;cursor:pointer;font-family:var(--sans);transition:background .2s}
+.btn:hover{background:var(--bronze-d)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.links .btn{padding:9px 16px;font-size:14px;color:#fff}
+.links .btn:hover{color:#fff}
+section{padding:84px 0}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);margin-bottom:12px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.4px;line-height:1.15}
+h1{font-size:clamp(36px,6vw,62px);max-width:820px}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+h3{font-size:21px;margin-bottom:8px}
+.lead{font-size:18px;color:var(--muted);max-width:640px;margin-top:20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero{padding:76px 0 70px}
+.trust{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);display:flex;gap:28px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.trust span::before{content:"";display:inline-block;width:7px;height:7px;background:var(--bronze);border-radius:50%;margin-right:9px;vertical-align:middle}
+.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:34px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px}
+.alt .card{background:var(--bg)}
+.card p{color:var(--muted);font-size:15px}
+.num{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--bronze);margin-bottom:6px}
+.note{font-size:13.5px;color:var(--muted);margin-top:22px;max-width:720px}
+.proof{margin-top:26px;font-size:14.5px;color:var(--muted);border-left:3px solid var(--bronze);padding:4px 0 4px 16px;max-width:640px}
+.work{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.shotw{display:block;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:#e9e3d6}
+.shotw img{display:block;width:100%;height:auto;transition:transform .4s ease}
+.shotw:hover img{transform:scale(1.05)}
+.shotw .vl{position:absolute;left:12px;bottom:12px;background:var(--ink);color:#fff;font-size:12px;font-weight:600;padding:7px 12px;border-radius:6px;opacity:0;transform:translateY(6px);transition:.25s}
+.shotw:hover .vl{opacity:1;transform:none}
+.work .body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.work h3{font-size:20px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 16px}
+.tags span{font-size:12px;font-weight:500;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:var(--bg)}
+.work .live{margin-top:auto;font-size:14px;font-weight:600;color:var(--bronze);text-decoration:none}
+.work .live:hover{color:var(--bronze-d)}
+.pgroup{margin-top:38px}
+.pgroup>h3{font-size:18px;color:var(--muted);font-family:var(--sans);font-weight:600;letter-spacing:.02em;margin-bottom:0}
+.price{display:flex;flex-direction:column}
+.price .amt{font-family:var(--serif);font-size:28px;font-weight:600;margin:4px 0 10px}
+.price .amt small{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--muted);margin-right:6px}
+.price .amt em{font-style:normal;font-family:var(--sans);font-size:13px;font-weight:500;color:var(--muted)}
+.price h3{font-size:19px;margin-bottom:0}
+.form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:30px;margin-top:34px;max-width:720px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:13.5px;font-weight:600;margin:0 0 6px}
+.field{margin-bottom:16px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:12px 14px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--bronze)}
+textarea{min-height:100px;resize:vertical}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+#msg{margin-top:14px;font-size:14.5px;display:none;padding:12px 14px;border-radius:8px}
+#msg.ok{display:block;background:#e7f5ee;color:#14684a}
+#msg.bad{display:block;background:#fdecea;color:#a1291d}
+.alt-contact{margin-top:22px;font-size:15px;color:var(--muted)}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .logo{font-size:20px;display:inline-block;margin-bottom:4px}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--ok);color:#fff;font-size:14px;font-weight:600;padding:13px 20px;border-radius:999px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.22);transition:opacity .2s}
+.wa.hide{opacity:0;pointer-events:none}
+@media(max-width:860px){.g3,.g4{grid-template-columns:1fr 1fr}.g2{grid-template-columns:1fr}}
+@media(max-width:600px){section{padding:60px 0}.hero{padding:48px 0 50px}.links a.nl{display:none}.g3,.g4{grid-template-columns:1fr}.row{grid-template-columns:1fr}.logo{font-size:21px}.form{padding:22px}.wrap{padding:0 20px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">The <b>Ancient</b> Project</a>
+    <nav class="links">
+      <a class="nl" href="#services">Services</a>
+      <a class="nl" href="#work">Work</a>
+      <a class="nl" href="#pricing">Pricing</a>
+      <a class="btn" href="#contact">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Websites, SEO and AI visibility</div>
+    <h1>Websites that bring in customers, and get you found on Google and AI tools.</h1>
+    <p class="lead">For businesses in Enugu and across Nigeria that want to be easy to find, easy to trust and easy to contact.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/2348141850484?text=Hi%2C%20I%20found%20The%20Ancient%20Project%20website.%20I%27d%20like%20a%20quote%20for%20my%20business.%20My%20business%20and%20what%20I%20need%3A%20" target="_blank" rel="noopener">Get a quote on WhatsApp</a>
+      <a class="btn ghost" href="#work">See the work</a>
+    </div>
+    <div class="trust">
+      <span>Scope and exact price before you pay</span>
+      <span>Built for phones first</span>
+      <span>Direct line, no middlemen</span>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="why">
+  <div class="wrap">
+    <div class="eyebrow">Why it matters</div>
+    <h2>Your customers are searching before they call.</h2>
+    <div class="g3">
+      <div class="card"><div class="num">01</div><h3>No site, or a broken one</h3><p>Many businesses list only a phone number. People who can't find you, or can't trust what they find, move on to the next result.</p></div>
+      <div class="card"><div class="num">02</div><h3>Search has changed</h3><p>Customers now ask Google and AI tools like ChatGPT who to trust. They name the businesses that are clearly described and easy to verify.</p></div>
+      <div class="card"><div class="num">03</div><h3>Referrals only go so far</h3><p>Word of mouth is great, but it has a ceiling. A good site works for you at night, on weekends and while you are with other customers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">Services</div>
+    <h2>Three ways to be found and chosen.</h2>
+    <div class="g3">
+      <div class="card"><h3>Websites</h3><p>Fast, clean, mobile-first sites for clinics, shops, schools and service businesses. Built so a visit turns into a call or a WhatsApp message.</p></div>
+      <div class="card"><h3>Get found on Google</h3><p>SEO and Google Business Profile setup, so people searching for what you do in your area find you first.</p></div>
+      <div class="card"><h3>Show up in AI tools</h3><p>Clear, structured content that helps ChatGPT, Gemini and Google's AI answers describe your business correctly and name it.</p></div>
+    </div>
+    <p class="proof">Content I've written has been featured on the University of Reading and Capsulink.</p>
+  </div>
+</section>
+
+<section class="alt" id="work">
+  <div class="wrap">
+    <div class="eyebrow">Recent work</div>
+    <h2>Working products, built from scratch.</h2>
+    <p class="lead" style="margin-top:0">Open any of them and use it yourself.</p>
+    <div class="g2">
+
+      <div class="card work">
+        <a class="shotw" href="https://rideconnects.vercel.app/" target="_blank" rel="noopener"><img loading="lazy" src="img/rideconnect.webp" alt="RideConnect sign-in screen"><span class="vl">Open live project ↗</span></a>
+        <div class="body">
+          <h3>RideConnect</h3>
+          <p>Ride-hailing platform with passenger and driver dashboards, a live map and trip tracking.</p>
+          <div class="tags"><span>Web app</span><span>Live map</span><span>Two user roles</span></div>
+          <a class="live" href="https://rideconnects.vercel.app/" target="_blank" rel="noopener">View live ↗</a>
+        </div>
+      </div>
+
+      <div class="card work">
+        <a class="shotw" href="https://roomly2-inky.vercel.app/" target="_blank" rel="noopener"><img loading="lazy" src="img/roomly.webp" alt="Roomly home screen on a phone"><span class="vl">Open live project ↗</span></a>
+        <div class="body">
+          <h3>Roomly</h3>
+          <p>Campus ordering and delivery app with vendor menus, timed delivery batches, payment confirmation and a live order countdown.</p>
+          <div class="tags"><span>Web app</span><span>Orders and payments</span><span>Admin board</span></div>
+          <a class="live" href="https://roomly2-inky.vercel.app/" target="_blank" rel="noopener">View live ↗</a>
+        </div>
+      </div>
+
+      <div class="card work">
+        <a class="shotw" href="https://momentum-get-fit.vercel.app/" target="_blank" rel="noopener"><img loading="lazy" src="img/momentum.webp" alt="Momentum fitness tracker dashboard"><span class="vl">Open live project ↗</span></a>
+        <div class="body">
+          <h3>Momentum Fitness Tracker</h3>
+          <p>Adaptive fitness tracker that adjusts its guidance to activity and progress over time.</p>
+          <div class="tags"><span>Web app</span><span>Dashboard</span><span>Progress analytics</span></div>
+          <a class="live" href="https://momentum-get-fit.vercel.app/" target="_blank" rel="noopener">View live ↗</a>
+        </div>
+      </div>
+
+      <div class="card work">
+        <a class="shotw" href="https://schoolmanagementsystem-101.netlify.app/" target="_blank" rel="noopener"><img loading="lazy" src="img/schoolpro.webp" alt="School management system sign-in screen"><span class="vl">Open live project ↗</span></a>
+        <div class="body">
+          <h3>School Management System</h3>
+          <p>School records, attendance, results and fees in one admin system, with parent messaging.</p>
+          <div class="tags"><span>Admin system</span><span>Results and fees</span><span>Mobile friendly</span></div>
+          <a class="live" href="https://schoolmanagementsystem-101.netlify.app/" target="_blank" rel="noopener">View live ↗</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="eyebrow">Pricing</div>
+    <h2>Clear starting prices.</h2>
+    <p class="lead" style="margin-top:0">Your exact quote depends on pages, features and content. You see it before anything starts.</p>
+
+    <div class="pgroup">
+      <h3>Websites (one-time)</h3>
+      <div class="g4">
+        <div class="card price"><h3>Landing page</h3><div class="amt"><small>From</small>₦150,000</div><p>One focused page that turns visits into calls and messages.</p></div>
+        <div class="card price"><h3>Business website</h3><div class="amt"><small>From</small>₦300,000</div><p>Around five pages, mobile-first, with contact buttons and SEO basics set up.</p></div>
+        <div class="card price"><h3>Corporate website</h3><div class="amt"><small>From</small>₦600,000</div><p>A larger site for established companies, with more pages and custom sections.</p></div>
+        <div class="card price"><h3>Online store</h3><div class="amt"><small>From</small>₦500,000</div><p>Product catalog, cart and an order flow your customers can use.</p></div>
+      </div>
+    </div>
+
+    <div class="pgroup">
+      <h3>Ongoing (monthly)</h3>
+      <div class="g3" style="margin-top:34px">
+        <div class="card price"><h3>Care plan</h3><div class="amt"><small>From</small>₦30,000<em> / month</em></div><p>Hosting, updates, fixes and backups so your site stays up and current.</p></div>
+        <div class="card price"><h3>Get Found (SEO)</h3><div class="amt"><small>From</small>₦100,000<em> / month</em></div><p>Google Business Profile, local SEO and content, with a monthly report of what was done.</p></div>
+        <div class="card price"><h3>Growth partnership</h3><div class="amt"><small>From</small>₦150,000<em> / month</em></div><p>Site care, SEO and AI visibility handled together, as one plan.</p></div>
+      </div>
+    </div>
+
+    <p class="note">These are starting prices. Ad budgets, if you run ads, are billed separately. No one can honestly guarantee rankings, so for SEO and AI visibility you get a clear monthly report of the work that was done.</p>
+  </div>
+</section>
+
+<section class="alt" id="process">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2>From first message to launch.</h2>
+    <div class="g4">
+      <div class="card"><div class="num">1</div><h3>Send a message</h3><p>Tell me about your business and what you need.</p></div>
+      <div class="card"><div class="num">2</div><h3>Get a scope and price</h3><p>You receive a plan and an exact price on WhatsApp. Nothing starts until you agree.</p></div>
+      <div class="card"><div class="num">3</div><h3>Build and review</h3><p>You see the work as it comes together and request changes.</p></div>
+      <div class="card"><div class="num">4</div><h3>Launch and grow</h3><p>Your site goes live, and you can add care or SEO if you want it to keep growing.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Get a quote</div>
+    <h2>Tell me about your business.</h2>
+    <p class="lead" style="margin-top:0">Send a few details and you get a scope and exact price on WhatsApp. There is no cost to start the conversation.</p>
+
+    <form class="form" id="quote" action="https://formspree.io/f/mwlbbllz" method="POST" novalidate>
+      <div class="row">
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Dr. Adaeze Okafor" required></div>
+        <div class="field"><label for="phone">WhatsApp number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. 0915 126 6633" required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="biz">Business name</label><input id="biz" name="business" type="text" placeholder="e.g. Bright Smile Dental Clinic"></div>
+        <div class="field"><label for="need">What do you need?</label>
+          <select id="need" name="need">
+            <option>A new website</option>
+            <option>Get found on Google (SEO)</option>
+            <option>Show up in AI tools</option>
+            <option>Website plus SEO</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+      </div>
+      <div class="field"><label for="details">Anything else? (optional)</label><textarea id="details" name="details" placeholder="What does your business do, and what is not working right now?"></textarea></div>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="New business inquiry (The Ancient Project)">
+      <button class="btn" type="submit" id="sendbtn" style="width:100%">Send request</button>
+      <div id="msg" role="status"></div>
+    </form>
+
+    <p class="alt-contact">Prefer to chat? Message on WhatsApp on <strong>0814 185 0484</strong>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top">The <b>Ancient</b> Project</a>
+    <div>Websites, SEO and AI visibility for businesses in Nigeria.</div>
+  </div>
+</footer>
+
+<a class="wa" id="fab" href="https://wa.me/2348141850484?text=Hi%2C%20I%20found%20The%20Ancient%20Project%20website.%20I%27d%20like%20a%20quote%20for%20my%20business.%20My%20business%20and%20what%20I%20need%3A%20" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+<script>
+(function(){
+  var f=document.getElementById('quote'),m=document.getElementById('msg'),b=document.getElementById('sendbtn');
+  function show(t,c){m.className=c;m.textContent=t}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=f.name.value.trim(),phone=f.phone.value.trim();
+    if(!name||!phone){show('Please add your name and WhatsApp number.','bad');return}
+    b.disabled=true;b.textContent='Sending...';show('','');
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){f.reset();show('Thank you. Your request is in, and you will get a reply on WhatsApp within 24 hours.','ok')}
+        else{show('Something went wrong. Please message on WhatsApp on 0814 185 0484 instead.','bad')}
+      })
+      .catch(function(){show('Could not send. Please check your connection or message on WhatsApp on 0814 185 0484.','bad')})
+      .then(function(){b.disabled=false;b.textContent='Send request'});
+  });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){document.getElementById('fab').classList.toggle('hide',e[0].isIntersecting)},{threshold:.15}).observe(document.getElementById('contact'));
+  }
+})();
+</script>
+</body>
+</html>

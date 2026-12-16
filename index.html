@@ -29,6 +29,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(250,247,241,.94);backdro
 .obtn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--ink);color:var(--ink);background:transparent;font:500 13px/1 var(--font);padding:10px 14px;border-radius:3px;text-decoration:none;white-space:nowrap}
 .obtn:hover{background:var(--ink);color:#fff}
 
+.logo.stack .nm{display:inline}
 /* shared */
 section{padding:84px 0}
 .band{background:var(--band)}
@@ -147,7 +148,8 @@ footer a{text-decoration:none}
   .step{grid-template-columns:40px 1fr;gap:4px 14px;align-items:start;padding:22px 0}
   .step .sa{grid-column:2;margin-top:8px}.step h3{font-size:19px}.step p{font-size:16px}
   .go{padding:22px 18px}.go .sbtn{flex-direction:column;align-items:stretch;gap:10px}.go .sbtn a{justify-content:center}.go .sbtn .or{text-align:center}
-  .form{padding:22px 18px}.obtn{padding:9px 12px}
+  .form{padding:22px 18px}.obtn{padding:8px 10px;font-size:12px;gap:5px}
+  .logo.stack{display:flex;flex-direction:column;line-height:1.1}.logo.stack .the{font-size:10.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}.logo.stack .nm{font-size:19px;letter-spacing:-.02em}
   .cta .btn{width:100%;justify-content:center}
   .form .btn{width:100%;justify-content:center}
 }
@@ -157,7 +159,7 @@ footer a{text-decoration:none}
 
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#top">The <b>Ancient</b> Project</a>
+    <a class="logo stack" href="#top"><span class="the">The</span> <span class="nm"><b>Ancient</b> Project</span></a>
     <nav class="links"><a href="#how">How it works</a><a href="#work">Past works</a><a href="#pricing">Pricing</a></nav>
     <div class="right"><a class="obtn" href="#contact">Free consultation <span aria-hidden="true">&#8599;</span></a></div>
   </div>
@@ -400,7 +402,9 @@ footer a{text-decoration:none}
       .then(function(){b.disabled=false;b.innerHTML=label});
   });
   if('IntersectionObserver' in window){
-    new IntersectionObserver(function(e){document.getElementById('fab').classList.toggle('hide',e[0].isIntersecting)},{threshold:.15}).observe(document.getElementById('contact'));
+    var fab=document.getElementById('fab'),seen={};
+    function watch(el,k){new IntersectionObserver(function(e){seen[k]=e[0].isIntersecting;fab.classList.toggle('hide',!!(seen.hero||seen.contact))},{threshold:.15}).observe(el)}
+    watch(document.querySelector('.hero'),'hero');watch(document.getElementById('contact'),'contact');
   }
 })();
 </script>

@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Ancient Project | Websites that get found on Google and AI tools</title>
+<meta name="description" content="Daniel builds websites, stores and apps for businesses, gets them found on Google and AI tools like ChatGPT, and adds paid ads for faster sales. For businesses in Nigeria and beyond.">
+<meta property="og:title" content="The Ancient Project | Websites that get found on Google and AI tools">
+<meta property="og:description" content="Websites, stores and apps built around your business, plus SEO, AI search visibility and paid ads.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%239A6B2F'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' fill='%23FAF7F1'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F1;--card:#FFFEFB;--band:#F2ECE0;--ink:#1C1814;--muted:#5E564A;--line:#E4DCCD;--bronze:#9A6B2F;--bronze-d:#7F5522;--gold:#D9B27A;--ok:#1A8F62;--font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px)}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(250,247,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:60px}
+.logo{font-weight:700;font-size:18px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--bronze);font-weight:700}
+.links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+.links a{text-decoration:none}.links a:hover{color:var(--ink)}
+.nav .right{justify-self:end}
+.obtn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--ink);color:var(--ink);background:transparent;font:500 13px/1 var(--font);padding:10px 14px;border-radius:3px;text-decoration:none;white-space:nowrap}
+.obtn:hover{background:var(--ink);color:#fff}
+.logo.stack .nm{display:inline}
+
+/* shared */
+section{padding:84px 0}
+.band{background:var(--band)}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:500;color:var(--bronze);margin-bottom:22px}
+.eyebrow i{display:block;width:26px;height:1px;background:var(--bronze)}
+.label{font-size:13px;font-weight:600;color:var(--bronze);margin-bottom:14px}
+h1,h2{font-weight:500;letter-spacing:-.035em;line-height:1.08}
+h1{font-size:clamp(31px,6.4vw,58px);max-width:720px}
+h1 .b{color:var(--bronze)}
+h2{font-size:clamp(27px,4.8vw,40px);max-width:680px}
+h3{font-weight:600;letter-spacing:-.01em;line-height:1.3}
+.lead{font-size:17px;color:var(--muted);max-width:620px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--bronze);color:#fff;font:600 14px/1 var(--font);padding:14px 20px;border-radius:3px;text-decoration:none;border:1px solid var(--bronze);cursor:pointer}
+.btn:hover{background:var(--bronze-d);border-color:var(--bronze-d)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.btn:disabled{opacity:.7;cursor:wait}
+.stepcta{margin-top:34px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.stepcta span{font-size:14px;color:var(--muted)}
+
+/* hero */
+.hero{padding:68px 0 60px}
+.hero .grid{display:grid;grid-template-columns:1.6fr .62fr;gap:56px;align-items:center}
+.hero .lead{max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.trust{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:30px;font-size:14px;color:var(--muted)}
+.trust li{position:relative;padding-left:22px}.trust li::before{content:"\2713";color:var(--bronze);font-weight:700;position:absolute;left:0}
+.who{margin:0}
+.who img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border:1px solid var(--line);background:var(--band)}
+.who figcaption{margin-top:12px;font-size:14px;color:var(--muted);line-height:1.4}
+.who figcaption b{display:block;color:var(--ink);font-size:18px;font-weight:600}
+
+/* start cards */
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.g2c{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px}
+.sc{background:var(--card);border:1px solid var(--line);padding:26px 24px}
+.sc svg{width:24px;height:24px;stroke:var(--bronze);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px;display:block}
+.sc h3{font-size:18px;margin-bottom:8px}
+.sc p{font-size:15px;color:var(--muted)}
+.sc a{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--bronze);text-decoration:none}
+
+/* step sections */
+.sn{font-size:24px;font-weight:700;color:var(--bronze);margin-bottom:14px;letter-spacing:-.01em}
+.feat{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:0 36px;margin-top:34px;border-top:1px solid var(--line)}
+.feat li{padding:18px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}
+.feat li b{display:block;color:var(--ink);font-size:16px;font-weight:600;margin-bottom:2px}
+.sub{font-size:20px;margin-top:56px}
+.sub+.lead{margin-top:8px}
+
+/* work */
+.hero-work{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;margin-top:26px}
+.shotw{display:block;position:relative;overflow:hidden;border:1px solid var(--line);background:#e9e3d6}
+.shotw img{display:block;width:100%;height:auto;transition:transform .4s ease}
+.shotw:hover img{transform:scale(1.04)}
+.shotw .vl{position:absolute;left:12px;bottom:12px;background:var(--ink);color:#fff;font-size:12px;font-weight:600;padding:7px 12px;border-radius:3px;opacity:0;transform:translateY(6px);transition:.25s}
+.shotw:hover .vl{opacity:1;transform:none}
+.badge{display:inline-block;background:var(--bronze);color:#fff;font-size:13px;font-weight:600;padding:5px 11px;border-radius:3px;margin-bottom:12px}
+.hero-work h3{font-size:24px;margin-bottom:8px}
+.hero-work p,.work p{font-size:15px;color:var(--muted)}
+.hero-work .btn{margin-top:18px}
+.g3w{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:26px}
+.g3w .shotw img{aspect-ratio:16/9;object-fit:cover;object-position:top}
+.wh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:14px 0 6px}
+.wh h3{font-size:17px}
+.wh a{font-size:13.5px;font-weight:600;color:var(--bronze);text-decoration:none;white-space:nowrap}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.tags span{font-size:12.5px;font-weight:500;color:var(--muted);border:1px solid var(--line);padding:4px 11px;background:var(--card)}
+.tags.big span{font-size:14px;padding:7px 14px;color:var(--ink)}
+
+/* scene + sequences */
+.scene{margin-top:30px;border-left:3px solid var(--bronze);padding:4px 0 4px 22px;font-size:19px;line-height:1.55;color:var(--ink);max-width:700px}
+.seq{list-style:none;counter-reset:s;margin-top:20px;border-top:1px solid var(--line)}
+.seq li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;column-gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.seq li::before{content:counter(s);grid-row:span 2;width:32px;height:32px;border:1px solid var(--bronze);border-radius:50%;color:var(--bronze);font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.seq h3{font-size:17px}
+.seq p{font-size:15px;color:var(--muted);max-width:620px;margin-top:2px}
+.proofs{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+.proofs .sc{padding:22px}
+.proofs .sc h3 small{display:block;font-weight:500;font-size:13px;color:var(--bronze);margin-top:2px}
+.honest{margin-top:34px;font-size:15px;color:var(--muted);max-width:660px;border-top:1px solid var(--line);padding-top:18px}
+.ticks{list-style:none;margin-top:26px;display:grid;gap:10px;font-size:16px;max-width:660px}
+.ticks li{position:relative;padding-left:24px;color:#3A342C}
+.ticks li::before{content:"\2713";position:absolute;left:0;color:var(--bronze);font-weight:700}
+
+/* start (dark) */
+.dark{background:var(--ink);color:#fff}
+.dark .label,.dark .sn{color:var(--gold)}
+.dark h2{color:#fff}
+.dark .lead{color:#EDE6D8}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.tile{display:block;border:1px solid #4B4337;padding:20px;border-radius:3px;text-decoration:none;color:#fff}
+.tile:hover{border-color:var(--gold);background:#262019}
+.tile b{display:block;font-size:17px;font-weight:600}
+.tile span{display:block;font-size:14px;color:#CFC6B6;margin-top:4px}
+.dark .alt{margin-top:28px;font-size:15px;color:#CFC6B6}
+.dark .alt a{display:inline-flex;margin-left:10px;background:#1F4D3A;border:1px solid #2f6b52;color:#fff;font-weight:600;font-size:14px;padding:11px 16px;border-radius:3px;text-decoration:none}
+.dark .alt a:hover{background:#26604a}
+
+/* about */
+.about{display:grid;grid-template-columns:.62fr 1.38fr;gap:52px;align-items:center}
+.about .who img{aspect-ratio:1/1;object-position:50% 20%}
+.about p{font-size:17px;color:var(--muted);margin-top:16px;max-width:600px}
+.about .btn{margin-top:26px}
+
+/* pricing */
+.pgroup{margin-top:44px}
+.pgroup>h3{font-size:18px;font-weight:600}
+.pgroup>h3 small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+.pc{display:grid;gap:18px;margin-top:18px}
+.pc.one{grid-template-columns:1fr}.pc.two{grid-template-columns:repeat(2,1fr)}.pc.three{grid-template-columns:repeat(3,1fr)}
+.price{background:var(--card);border:1px solid var(--line);padding:26px 24px}
+.price h3{font-size:18px}
+.price .amt{font-size:28px;font-weight:600;letter-spacing:-.03em;margin:8px 0 10px}
+.price .amt em{font-style:normal;font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0}
+.price p{font-size:15px;color:var(--muted)}
+.price.free{border-color:var(--gold)}
+.price.free p{max-width:680px}
+.price.free p+p{margin-top:10px}
+.price .btn{margin-top:20px}
+.note{font-size:13.5px;color:var(--muted);margin-top:24px;max-width:720px}
+.pay{margin-top:56px}
+.pay>h3{font-size:20px}
+.pay .after{margin-top:18px;font-size:15px;color:var(--ink);max-width:700px;background:var(--card);border:1px solid var(--line);padding:16px 18px}
+
+.chk{list-style:none;margin-top:16px;display:grid;gap:8px;font-size:14.5px;color:#3A342C}
+.chk li{position:relative;padding-left:22px}
+.chk li::before{content:"\2713";position:absolute;left:0;color:var(--bronze);font-weight:700}
+.chk li b{font-weight:600}
+/* contact */
+.cgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.cgrid .lead{margin-top:18px}
+.wa-alt{margin-top:26px;font-size:14.5px;color:var(--muted)}
+.wa-alt a{display:block;margin-top:4px;font-weight:600;color:var(--ok);text-decoration:none}
+.form{background:var(--card);border:1px solid var(--line);padding:30px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px}
+label small{font-weight:400;color:var(--muted)}
+.field{margin-bottom:16px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:3px;padding:12px 13px}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(154,107,47,.35);border-color:var(--bronze)}
+textarea{min-height:110px;resize:vertical}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.hint{font-size:13px;color:var(--muted);margin:2px 0 16px}
+#msg{margin-top:14px;font-size:14.5px;display:none;padding:12px 14px;border-radius:3px}
+#msg.ok{display:block;background:#e7f5ee;color:#14684a}
+#msg.bad{display:block;background:#fdecea;color:#a1291d}
+
+footer{padding:30px 0 44px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+footer .f{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+footer .logo{font-size:16px;display:inline-block;margin-bottom:6px;color:var(--ink)}
+footer .r{display:flex;gap:26px}
+footer a{text-decoration:none}
+.wafab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--ok);color:#fff;font-size:14px;font-weight:600;padding:13px 20px;border-radius:999px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.22);transition:opacity .2s}
+.wafab.hide{opacity:0;pointer-events:none}
+
+@media(max-width:900px){
+  .hero .grid{grid-template-columns:1fr;gap:26px}
+  .hero .who{order:-1;display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:center}
+  .hero .who img{aspect-ratio:1/1;border-radius:50%}
+  .hero .who figcaption{margin:0}
+  .g3,.pc.three,.g3w,.tiles{grid-template-columns:1fr 1fr}
+  .cgrid{grid-template-columns:1fr;gap:34px}
+  .hero-work{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr;gap:28px}
+  .about .who{max-width:240px}
+  .links{display:none}.nav{grid-template-columns:1fr auto}
+}
+@media(max-width:640px){
+  .wrap{padding:0 20px}section{padding:60px 0}.hero{padding:34px 0 48px}
+  .g3,.g2c,.g3w,.pc.two,.pc.three,.tiles,.feat,.proofs{grid-template-columns:1fr}.row{grid-template-columns:1fr}
+  .form{padding:22px 18px}.obtn{padding:8px 10px;font-size:12px;gap:5px}
+  .logo.stack{display:flex;flex-direction:column;line-height:1.1}.logo.stack .the{font-size:10.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}.logo.stack .nm{font-size:19px;letter-spacing:-.02em}
+  .cta .btn,.stepcta .btn,.hero-work .btn,.about .btn{width:100%;justify-content:center}
+  .form .btn{width:100%;justify-content:center}
+  .dark .alt a{display:flex;justify-content:center;margin:12px 0 0}
+  .scene{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shotw img,.shotw .vl,.wafab{transition:none}}
+</style>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo stack" href="#top"><span class="the">The</span> <span class="nm"><b>Ancient</b> Project</span></a>
+    <nav class="links"><a href="#how">How it works</a><a href="#work">Past works</a><a href="#daniel">About</a><a href="#pricing">Pricing</a></nav>
+    <div class="right"><a class="obtn" href="#contact">Free consultation <span aria-hidden="true">&#8599;</span></a></div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow"><i></i>Build it. Get found. Bring in buyers.</div>
+      <h1>Turn your idea into a real business customers can find online and buy from.</h1>
+      <p class="lead">Your idea has a vibrant market of scattered customers who want to buy. You just need to build it right to funnel them to you.</p>
+      <div class="cta">
+        <a class="btn" href="https://wa.me/2348141850484?text=Hi%2C%20I%20found%20The%20Ancient%20Project%20website.%20I%27d%20like%20a%20free%20consultation%20about%20my%20idea%20or%20business.%20About%20me%20and%20what%20I%20need%3A%20" target="_blank" rel="noopener">Start a free consultation <span aria-hidden="true">&#8599;</span></a>
+        <a class="btn line" href="#how">See how it works <span aria-hidden="true">&#8595;</span></a>
+      </div>
+      <ul class="trust">
+        <li>Free consultation, even if you are not ready to buy</li>
+        <li>You see the scope and exact price before you pay</li>
+        <li>You deal with me directly, no middlemen</li>
+      </ul>
+    </div>
+    <figure class="who">
+      <img src="img/daniel.webp" alt="Daniel, web developer and SEO specialist" width="640" height="640">
+      <figcaption><b>Daniel</b>Web developer and SEO specialist</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="how" class="band">
+  <div class="wrap">
+    <div class="label">Where are you starting from?</div>
+    <h2>The whole journey in 4 steps.</h2>
+    <div class="g3">
+      <div class="sc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>
+        <h3>I have an idea</h3>
+        <p>You can picture the product, the store or the site, but nothing is built yet. It gets turned into something real that people can use and pay for.</p>
+        <a href="#build">Start at Step 1</a>
+      </div>
+      <div class="sc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3M10 20v-5h4v5"/></svg>
+        <h3>I have a business already</h3>
+        <p>You do good work but depend on referrals and walk-ins. A proper site that shows up in search gives you a steady channel of new customers.</p>
+        <a href="#build">See what you get</a>
+      </div>
+      <div class="sc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>
+        <h3>I have a site, but few customers</h3>
+        <p>The site exists but nobody is finding it. Visibility and paid ads bring in people who are already looking to buy.</p>
+        <a href="#found">See Steps 2 and 3</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STEP 1 -->
+<section id="build">
+  <div class="wrap">
+    <div class="sn">Step 1: Build it</div>
+    <h2>A site, store or app built around your business.</h2>
+    <p class="lead">Every build starts from what your customers need to do: call you, book, order or pay. Then the site is designed around that.</p>
+
+    <ul class="feat">
+      <li><b>Works on phones first</b>Most of your customers will open it on a phone, so that is where it is tested first.</li>
+      <li><b>Easy ways to reach you</b>WhatsApp, call and enquiry buttons placed where people decide.</li>
+      <li><b>Orders and payments, if you sell</b>Menus or products, checkout and payment confirmation, like the store example below.</li>
+      <li><b>An admin area, where you need one</b>Add products, check orders or update content without calling a developer.</li>
+      <li><b>Readable by Google and AI tools</b>The structure is set up properly from day one, which Step 2 builds on.</li>
+      <li><b>Built from scratch</b>Not a template with your logo on it. It looks and works like your business.</li>
+    </ul>
+
+    <h3 class="sub">What a finished build looks like</h3>
+    <div id="work" class="hero-work">
+      <a class="shotw" href="https://roomly2-inky.vercel.app/" target="_blank" rel="noopener"><img loading="lazy" src="img/roomly.webp" alt="Roomly home screen on a phone"><span class="vl">Open live project &#8599;</span></a>
+      <div>
+        <span class="badge">Store and ordering example</span>
+        <h3>Roomly</h3>
+        <p>A working ordering and delivery app with vendor menus, timed delivery batches, payment confirmation, a live order countdown and an admin board. Open it and look around.</p>
+        <div class="tags"><span>Online store</span><span>Orders and payments</span><span>Admin board</span></div>
+        <a class="btn line" href="https://roomly2-inky.vercel.app/" target="_blank" rel="noopener">Open Roomly <span aria-hidden="true">&#8599;</span></a>
+      </div>
+    </div>
+
+    <div class="g3w">
+      <div class="work">
+        <a class="shotw" href="https://rideconnects.vercel.app/" target="_blank" rel="noopener"><img loading="lazy" src="img/rideconnect.webp" alt="RideConnect sign-in screen"><span class="vl">Open live project &#8599;</span></a>
+        <div class="wh"><h3>RideConnect</h3><a href="https://rideconnects.vercel.app/" target="_blank" rel="noopener">View live &#8599;</a></div>
+        <p>Ride-hailing platform with passenger and driver dashboards, a live map and trip tracking.</p>
+      </div>
+      <div class="work">
+        <a class="shotw" href="https://momentum-get-fit.vercel.app/" target="_blank" rel="noopener"><img loading="lazy" src="img/momentum.webp" alt="Momentum fitness tracker dashboard"><span class="vl">Open live project &#8599;</span></a>
+        <div class="wh"><h3>Momentum Fitness Tracker</h3><a href="https://momentum-get-fit.vercel.app/" target="_blank" rel="noopener">View live &#8599;</a></div>
+        <p>Adaptive fitness tracker that adjusts its guidance to activity and progress over time.</p>
+      </div>
+      <div class="work">
+        <a class="shotw" href="https://schoolmanagementsystem-101.netlify.app/" target="_blank" rel="noopener"><img loading="lazy" src="img/schoolpro.webp" alt="School management system sign-in screen"><span class="vl">Open live project &#8599;</span></a>
+        <div class="wh"><h3>School Management System</h3><a href="https://schoolmanagementsystem-101.netlify.app/" target="_blank" rel="noopener">View live &#8599;</a></div>
+        <p>School records, attendance, results and fees in one admin system, with parent messaging.</p>
+      </div>
+    </div>
+
+    <h3 class="sub">Built for businesses like yours</h3>
+    <div class="tags big">
+      <span>Online stores</span><span>Real estate</span><span>Solar companies</span><span>Manufacturing</span><span>Clinics</span><span>Schools</span><span>And more</span>
+    </div>
+    <p class="lead" style="margin-top:16px">Don't see your type of business? Tell me what you do and I will tell you how I would build it.</p>
+
+    <div class="stepcta">
+      <a class="btn" href="#contact" data-need="Not sure yet, I want advice">Request a free consultation <span aria-hidden="true">&#8599;</span></a>
+      <span>Free, and no payment needed to talk.</span>
+    </div>
+  </div>
+</section>
+
+<!-- STEP 2 -->
+<section id="found" class="band">
+  <div class="wrap">
+    <div class="sn">Step 2: Get found</div>
+    <h2>When people search for what you sell, your name should come up.</h2>
+    <p class="scene">Someone types &ldquo;solar installer in Abuja&rdquo; into Google. Another person asks ChatGPT, &ldquo;Which solar company can I trust in Abuja?&rdquo; The business that shows up gets the call. If yours does not, you never find out that customer existed.</p>
+
+    <div class="g2c">
+      <div class="sc">
+        <h3>On Google</h3>
+        <p>People search, look at the first few results and click one. The higher you appear, the more visits and enquiries you get.</p>
+      </div>
+      <div class="sc">
+        <h3>In AI tools</h3>
+        <p>People ask ChatGPT or Gemini and get one answer that names a few businesses. There is no page two. You are either mentioned or you are not.</p>
+      </div>
+    </div>
+    <p class="lead">These two work differently, so I set your business up for both.</p>
+
+    <h3 class="sub">What the monthly work looks like</h3>
+    <ol class="seq">
+      <li><h3>Make your site easy to read</h3><p>Clean structure and page setup, so Google and AI tools understand what you do and where you do it.</p></li>
+      <li><h3>Keep your business details consistent</h3><p>The same name, address, phone number and description wherever you appear online.</p></li>
+      <li><h3>Publish pages that answer your customers' questions</h3><p>The real questions people type in before they buy, answered clearly on your site.</p></li>
+      <li><h3>Send you a monthly report</h3><p>What was done, what changed and what comes next, in plain language.</p></li>
+    </ol>
+
+    <h3 class="sub">I have done this before</h3>
+    <div class="proofs">
+      <div class="sc">
+        <h3>Capsulink<small>Paid partnership</small></h3>
+        <p>I created content built around what people search for, such as how to promote on Instagram with a link, so it shows up when people look for answers.</p>
+        <a href="https://www.capsulink.com/blog/how-to-shorten-an-instagram-url-and-increase-ctr/" target="_blank" rel="noopener">Read the article &#8599;</a>
+      </div>
+      <div class="sc">
+        <h3>University of Reading<small>Guest partnership</small></h3>
+        <p>I created content to help graduates and career students find the career path that suits them, as a guest partner.</p>
+        <a href="https://blogs.reading.ac.uk/careers/how-projects-and-part-time-jobs-boost-career-skills/" target="_blank" rel="noopener">Read the article &#8599;</a>
+      </div>
+    </div>
+
+    <p class="honest">Nobody can honestly guarantee rankings or AI mentions. SEO usually takes a few months to show movement, so you get a monthly report that shows the work done and what changed. This is &#8358;145,000 a month, and site maintenance is included.</p>
+
+    <div class="stepcta">
+      <a class="btn" href="#contact" data-need="Get found on Google and AI tools">Talk to me about getting found <span aria-hidden="true">&#8599;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- STEP 3 -->
+<section id="ads">
+  <div class="wrap">
+    <div class="sn">Step 3: Get buyers</div>
+    <h2>Ads bring buyers while search builds up.</h2>
+    <p class="lead">Search visibility grows over months, and referrals or outreach can be slow. Ads put your site in front of people who are ready to buy now, on Google, Facebook, Instagram and TikTok.</p>
+    <ul class="ticks">
+      <li>You choose the goal: calls, WhatsApp messages, orders or enquiries.</li>
+      <li>People land on your own site, so every click ends where you can convert it.</li>
+      <li>Your ad budget is billed separately from my service fee.</li>
+      <li>Ads work best once your site is live, so they usually come after the build.</li>
+    </ul>
+    <div class="stepcta">
+      <a class="btn" href="#contact" data-need="Paid ads">Ask about ads <span aria-hidden="true">&#8599;</span></a>
+      <span>Quoted by platform and goal.</span>
+    </div>
+  </div>
+</section>
+
+<!-- STEP 4 -->
+<section id="start" class="dark">
+  <div class="wrap">
+    <div class="sn">Step 4: Start here</div>
+    <h2>Choose what you need and request a free consultation.</h2>
+    <p class="lead">Tap what fits. It fills in the form for you, and I will reply to talk it through. You are welcome to ask even if you are not ready to buy.</p>
+    <div class="tiles">
+      <a class="tile" href="#contact" data-need="Landing page site"><b>Landing page site</b><span>One focused page. &#8358;195,000, ready in 2 to 3 days.</span></a>
+      <a class="tile" href="#contact" data-need="Premium site"><b>Premium site</b><span>A professional site built around your business. &#8358;350,000.</span></a>
+      <a class="tile" href="#contact" data-need="Custom site"><b>Custom site</b><span>Payments, logins, bookings or integrations. &#8358;450,000 to &#8358;950,000.</span></a>
+      <a class="tile" href="#contact" data-need="Get found on Google and AI tools"><b>Get found on Google and AI tools</b><span>&#8358;145,000 a month, maintenance included.</span></a>
+      <a class="tile" href="#contact" data-need="Paid ads"><b>Paid ads</b><span>Quoted by platform and goal.</span></a>
+      <a class="tile" href="#contact" data-need="Not sure yet, I want advice"><b>Not sure yet</b><span>Start with the free consultation and plan.</span></a>
+    </div>
+    <p class="alt">Prefer to chat?<a href="https://wa.me/2348141850484?text=Hi%2C%20I%20found%20The%20Ancient%20Project%20website.%20I%27d%20like%20a%20free%20consultation%20about%20my%20idea%20or%20business.%20About%20me%20and%20what%20I%20need%3A%20" target="_blank" rel="noopener">Chat on WhatsApp <span aria-hidden="true">&#8599;</span></a></p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="daniel">
+  <div class="wrap about">
+    <figure class="who">
+      <img loading="lazy" src="img/daniel.webp" alt="Daniel, web developer and SEO specialist" width="640" height="640">
+    </figure>
+    <div>
+      <div class="label">Who you will work with</div>
+      <h2>I'm Daniel.</h2>
+      <p>I build websites, stores and apps, and I help businesses get found on Google and AI tools. I have been doing SEO since 2022. I have created search content for <a href="https://www.capsulink.com/blog/how-to-shorten-an-instagram-url-and-increase-ctr/" target="_blank" rel="noopener">Capsulink</a>, a platform from Latvia, that helped grow its signups, and partnered with the <a href="https://blogs.reading.ac.uk/careers/how-projects-and-part-time-jobs-boost-career-skills/" target="_blank" rel="noopener">University of Reading</a>, ranked among the UK's top 30 universities by Times Higher Education.</p>
+      <p>I built every project on this page, and I lead a small team of three. We take a maximum of 5 projects per month. You deal with me directly, from the first conversation to launch day, with no account managers and no hand-offs.</p>
+      <a class="btn" href="https://wa.me/2348141850484?text=Hi%20Daniel%2C%20I%20found%20The%20Ancient%20Project%20website.%20I%27d%20like%20a%20free%20consultation%20about%20my%20idea%20or%20business.%20About%20me%20and%20what%20I%20need%3A%20" target="_blank" rel="noopener">Message Daniel on WhatsApp <span aria-hidden="true">&#8599;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap" class="band">
+<div class="wrap">
+<div class="label">What you get</div>
+<h2>A 90-Day Growth Roadmap built from your numbers.</h2>
+<p class="lead">A site alone does not bring customers. The roadmap shows how many enquiries or orders your business needs, what to do each week to get them, and what each step costs. It shows the math. It is not a promise of revenue.</p>
+<ol class="seq">
+<li><h3>Market snapshot</h3><p>Who is searching for what you sell, what they type, and what your top competitors are doing.</p></li>
+<li><h3>Your buyers' questions</h3><p>The 10 to 15 questions they ask on Google and ChatGPT, matched to the pages that answer them.</p></li>
+<li><h3>Your target</h3><p>The enquiries or orders you need to reach your revenue goal, worked out from your own sale value and close rate.</p></li>
+<li><h3>Week-by-week plan</h3><p>What to fix first, what to publish and when to add ads, from day 1 to day 90.</p></li>
+<li><h3>What each step costs</h3><p>So you always know the next step and its price before you commit.</p></li>
+</ol>
+<p class="honest"><b>Who gets what:</b> everyone gets a short version in the free consultation: your target, 3 real buyer questions and 2 competitors. The full roadmap is included with any paid plan.</p>
+<div class="stepcta"><a class="btn" href="#contact" data-need="Not sure yet, I want advice">Get my free target and plan <span aria-hidden="true">&#8599;</span></a></div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="label">Pricing</div>
+    <h2>Clear, honest pricing.</h2>
+    <p class="lead">Start free. You pay only when you are ready to build, and you see your exact price before anything starts.</p>
+
+    <div class="pgroup">
+      <h3>Start here <small>(free)</small></h3>
+      <div class="pc one">
+        <div class="price free">
+          <h3>Free consultation and plan</h3>
+          <div class="amt">Free</div>
+          <p>We talk through your idea and how your business operates. No payment and no pressure. You leave the call with:</p>
+<ul class="chk">
+<li><b>Your target:</b> how many enquiries or orders you need a month to hit your revenue goal</li>
+<li><b>3 real questions</b> your buyers ask on Google and ChatGPT</li>
+<li><b>2 competitors</b> already showing up, and what they do</li>
+<li><b>The cost of each step</b>, so the next move is clear</li>
+<li><b>A written plan</b> if you want to move forward: what to build, its requirements, timeline and exact cost</li>
+</ul>
+<p style="margin-top:14px">The full 90-Day Growth Roadmap comes with any paid plan.</p>
+          <p>My team of three and I take a maximum of 5 projects per month, so every project gets real attention and the quality stays high.</p>
+          <a class="btn" href="#contact" data-need="Not sure yet, I want advice">Request a free consultation <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pgroup">
+      <h3>Build it <small>(one-time)</small></h3>
+      <div class="pc three">
+        <div class="price">
+          <h3>Landing page site</h3>
+          <div class="amt">&#8358;195,000</div>
+          <p>One focused page that turns visits into calls and messages. Ready in 2 to 3 days.</p>
+<ul class="chk">
+<li>One page, designed from scratch</li>
+<li>Built and tested on phones first</li>
+<li>WhatsApp, call and enquiry buttons</li>
+<li>Enquiry form sent to your WhatsApp or email</li>
+<li>Basic Google setup</li>
+<li>Live on your own domain</li>
+<li><b>Full 90-Day Growth Roadmap</b></li>
+<li>Up to 5 rounds of changes in the same month</li>
+</ul>
+        </div>
+        <div class="price">
+          <span class="badge">Most popular</span><h3>Premium site</h3>
+          <div class="amt">&#8358;350,000</div>
+          <p>A professional site built from scratch around what your customers need to do. Most are ready within about a week.</p>
+<ul class="chk">
+<li>5 or more pages, depending on the main pages your business needs</li>
+<li>Everything in the Landing page site</li>
+<li>Set up to appear in Google search and be recommended in AI tools when customers search</li>
+<li>Consistent business details across the site</li>
+<li><b>Full 90-Day Growth Roadmap</b></li>
+<li>Up to 5 rounds of changes in the same month</li>
+</ul>
+        </div>
+        <div class="price">
+          <h3>Custom site</h3>
+          <div class="amt" style="font-size:24px">&#8358;450,000 to &#8358;950,000</div>
+          <p>For builds that need more. Your exact price and timeline are set in your free plan.</p>
+<ul class="chk">
+<li>Everything in the Premium site</li>
+<li>Payments, logins or bookings, as needed</li>
+<li>Admin dashboard or links to other systems</li>
+<li><b>Full 90-Day Growth Roadmap</b></li>
+<li>Written scope, price and timeline before you pay</li>
+<li>Up to 5 rounds of changes in the same month</li>
+</ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="pgroup">
+      <h3>Keep it running and growing <small>(monthly)</small></h3>
+      <div class="pc three">
+        <div class="price"><h3>Site updates and maintenance</h3><div class="amt">&#8358;45,000<em> / month</em></div><p>Updates, fixes, hosting care and backups, so your site stays up and current.</p></div>
+        <div class="price"><h3>SEO and AI search optimization</h3><div class="amt">&#8358;145,000<em> / month</em></div><p>Monthly work to keep you found on Google and recommended in AI searches.</p>
+<ul class="chk">
+<li>At least 4 pages a month that answer your buyers' questions</li>
+<li>Monthly check of 10 buyer questions in ChatGPT and Gemini, showing whether you are mentioned</li>
+<li>Keyword and competitor tracking</li>
+<li>Site maintenance included</li>
+<li>Monthly report in plain language</li>
+<li><b>Full 90-Day Growth Roadmap</b> in month one, refreshed every quarter</li>
+</ul></div>
+        <div class="price"><h3>Paid ads</h3><div class="amt">Custom quote</div><p>Google, Facebook, Instagram and TikTok campaigns, quoted by platform and goal. Ad spend is billed separately.</p></div>
+      </div>
+    </div>
+
+    <div class="pay">
+      <h3>How we work together</h3>
+      <ol class="seq">
+        <li><h3>Free consultation and plan</h3><p>We talk through your idea and how your business operates. If you want to move forward, I draft your plan. No payment and no pressure.</p></li>
+        <li><h3>Scope and exact price</h3><p>You see what will be built and what it costs before you pay anything.</p></li>
+        <li><h3>Pay half to begin</h3><p>First-time customers pay 50% to start. I begin once I have your deposit and the details I need about your business.</p></li>
+        <li><h3>I build it</h3><p>Landing pages take 2 to 3 days. Most other sites are ready within about a week. A larger build gets its timeline in your quote.</p></li>
+        <li><h3>You review, then pay the rest</h3><p>You check the finished site and ask for changes. Up to 5 rounds of changes are included in the same month, and a round is one combined list of changes. The second 50% is paid once the project is complete, before the site goes live on your domain.</p></li>
+      </ol>
+      <p class="after">Ongoing monthly services, like maintenance, SEO and AI search, and ad management, are paid in advance for each month.</p>
+    </div>
+
+    <p class="note">Prices are in Naira. Ad budgets are billed separately. Based outside Nigeria? Ask for a quote in your currency. No one can honestly guarantee rankings, so for SEO and AI visibility you get a clear monthly report of the work done.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="band">
+  <div class="wrap cgrid">
+    <div>
+      <div class="label">Your next step</div>
+      <h2>Tell me about your idea or business.</h2>
+      <p class="lead">Share a little about what you're building. I'll reply on WhatsApp so we can talk about your business. It's free, even if you are not ready to buy now, and if you want to move forward I'll draft your plan at no cost.</p>
+      <div class="wa-alt">Rather chat on WhatsApp?<a href="https://wa.me/2348141850484?text=Hi%2C%20I%20found%20The%20Ancient%20Project%20website.%20I%27d%20like%20a%20free%20consultation%20about%20my%20idea%20or%20business.%20About%20me%20and%20what%20I%20need%3A%20" target="_blank" rel="noopener">Start a conversation &#8599;</a></div>
+    </div>
+
+    <form class="form" id="quote" action="https://formspree.io/f/mwlbbllz" method="POST" novalidate>
+      <div class="row">
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="phone">WhatsApp number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+234 ..." required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="email">Email address <small>(optional)</small></label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="biz">Business name or type of business</label><input id="biz" name="business" type="text" placeholder="e.g. Solar company in Lagos" required></div>
+      </div>
+      <div class="field"><label for="need">What do you need?</label>
+        <select id="need" name="need" required>
+          <option value="">Select one</option>
+          <option>Landing page site</option>
+          <option>Premium site</option>
+          <option>Custom site</option>
+          <option>Get found on Google and AI tools</option>
+          <option>Paid ads</option>
+          <option>Site updates and maintenance</option>
+          <option>Not sure yet, I want advice</option>
+        </select>
+      </div>
+      <div class="row">
+<div class="field"><label for="avg">Average sale value <small>(optional)</small></label><input id="avg" name="avg_sale" type="text" placeholder="e.g. &#8358;150,000"></div>
+<div class="field"><label for="goal">Monthly revenue goal <small>(optional)</small></label><input id="goal" name="revenue_goal" type="text" placeholder="e.g. &#8358;2,000,000"></div>
+</div>
+<div class="field"><label for="cur">Enquiries or orders per month now <small>(optional)</small></label><input id="cur" name="current_enquiries" type="text" placeholder="e.g. 5, or none yet"></div>
+<p class="hint">Fill these in and I will have your target worked out before we talk.</p>
+<div class="field"><label for="details">Tell me a little about it <small>(optional)</small></label><textarea id="details" name="details"></textarea></div>
+      <p class="hint">I reply on WhatsApp, usually within 24 hours.</p>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="New consultation request (The Ancient Project)">
+      <button class="btn" type="submit" id="sendbtn">Request my free consultation <span aria-hidden="true">&#8599;</span></button>
+      <div id="msg" role="status"></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap f">
+    <div>
+      <a class="logo" href="#top">The <b>Ancient</b> Project</a>
+      <div>Websites, SEO, ads and AI visibility for businesses in Nigeria and beyond.</div>
+    </div>
+    <div class="r"><a href="#top">Back to top &#8593;</a><span>&copy; 2026 The Ancient Project</span></div>
+  </div>
+</footer>
+
+<a class="wafab" id="fab" href="https://wa.me/2348141850484?text=Hi%2C%20I%20found%20The%20Ancient%20Project%20website.%20I%27d%20like%20a%20free%20consultation%20about%20my%20idea%20or%20business.%20About%20me%20and%20what%20I%20need%3A%20" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+<script>
+(function(){
+  var f=document.getElementById('quote'),m=document.getElementById('msg'),b=document.getElementById('sendbtn'),sel=document.getElementById('need');
+  var label=b.innerHTML;
+  function show(t,c){m.className=c;m.textContent=t}
+  function track(n){try{if(window.va)window.va('event',{name:n})}catch(e){}}
+
+  /* tapping a "what I need" button pre-selects the dropdown, then the page scrolls to the form */
+  document.querySelectorAll('[data-need]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var v=a.getAttribute('data-need');
+      for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===v){sel.selectedIndex=i;break}}
+      track('need_selected');
+    });
+  });
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="https://wa.me"]');
+    if(a)track('whatsapp_click');
+  });
+
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=f.name.value.trim(),phone=f.phone.value.trim(),biz=f.business.value.trim(),need=f.need.value;
+    if(!name||!phone||!biz||!need){show('Please add your name, WhatsApp number, business and what you need so I can reply.','bad');return}
+    b.disabled=true;b.textContent='Sending...';show('','');
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){f.reset();track('form_submitted');show('Thank you. Your request is in, and you will hear back within 24 hours.','ok')}
+        else{show('Something went wrong. Please message on WhatsApp on +234 814 185 0484 instead.','bad')}
+      })
+      .catch(function(){show('Could not send. Please check your connection or message on WhatsApp on +234 814 185 0484.','bad')})
+      .then(function(){b.disabled=false;b.innerHTML=label});
+  });
+
+  if('IntersectionObserver' in window){
+    var fab=document.getElementById('fab'),seen={};
+    function watch(el,k){new IntersectionObserver(function(e){seen[k]=e[0].isIntersecting;fab.classList.toggle('hide',!!(seen.hero||seen.start||seen.contact))},{threshold:.15}).observe(el)}
+    watch(document.querySelector('.hero'),'hero');watch(document.getElementById('start'),'start');watch(document.getElementById('contact'),'contact');
+  }
+})();
+</script>
+</body>
+</html>
